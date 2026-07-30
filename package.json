@@ -1,0 +1,9 @@
+{
+  "name": "pi-adtention",
+  "private": true,
+  "type": "module",
+  "description": "ADtention sponsor line integration for Pi",
+  "dependencies": {
+    "@adtention/sdk": "^0.4.0"
+  }
+}
